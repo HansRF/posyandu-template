@@ -1,15 +1,15 @@
 :root {
-    --green-950: #10251e;
-    --green-900: #16372c;
-    --green-800: #1d4a3a;
-    --green-700: #286550;
-    --green-600: #347c62;
-    --lime: #d9f99d;
-    --cream: #f5f7f2;
+    --green-950: #180d36;
+    --green-900: #29145f;
+    --green-800: #402182;
+    --green-700: #6336b3;
+    --green-600: #7c4dcc;
+    --lime: #ffd84d;
+    --cream: #fbf8ef;
     --paper: #ffffff;
-    --ink: #1b2b24;
-    --muted: #6d7a73;
-    --line: #e5ebe6;
+    --ink: #271f38;
+    --muted: #756d82;
+    --line: #ece7f2;
 }
 
 * { box-sizing: border-box; }
@@ -94,6 +94,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
     color: var(--green-900);
 }
 
+.nav-menu a.active {
+    box-shadow: 0 8px 22px rgba(255,216,77,.18);
+}
+
 .nav-login {
     justify-self: end;
     display: inline-flex;
@@ -123,8 +127,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
     align-items: center;
     overflow: hidden;
     background:
-        radial-gradient(circle at 78% 28%, rgba(217,249,157,.13), transparent 21rem),
-        linear-gradient(135deg, #10251e 0%, #16372c 62%, #1d4a3a 100%);
+        radial-gradient(circle at 78% 28%, rgba(255,216,77,.16), transparent 21rem),
+        linear-gradient(135deg, #180d36 0%, #32156f 58%, #6733ad 100%);
     color: #fff;
 }
 
@@ -199,7 +203,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 
 .button-primary svg { width: 20px; height: 20px; }
-.button-primary:hover { background: #e5ffb4; transform: translateY(-2px); }
+.button-primary:hover { background: #ffe675; transform: translateY(-2px); }
 
 .button-secondary {
     border: 1px solid rgba(255,255,255,.15);
@@ -229,8 +233,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
     font-size: 10px;
     font-weight: 800;
 }
-.proof-avatars span:first-child { margin-left: 0; background: #cae6d7; }
-.proof-avatars span:last-child { background: #e7edaa; }
+.proof-avatars span:first-child { margin-left: 0; background: #e8daf8; }
+.proof-avatars span:last-child { background: #ffe9a3; }
 .hero-proof > div:last-child { display: flex; flex-direction: column; }
 .hero-proof strong { font-size: 12px; }
 .hero-proof small { margin-top: 3px; color: rgba(255,255,255,.48); font-size: 10px; }
@@ -247,7 +251,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
     width: 430px;
     height: 430px;
     border-radius: 50%;
-    background: rgba(217,249,157,.09);
+    background: linear-gradient(135deg, rgba(255,216,77,.16), rgba(124,77,204,.18));
     filter: blur(2px);
 }
 
