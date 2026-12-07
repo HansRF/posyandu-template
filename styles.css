@@ -228,7 +228,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
     margin-left: -7px;
     border: 2px solid var(--green-900);
     border-radius: 50%;
-    background: #eff5e8;
+    background: #f3eff8;
     color: var(--green-800);
     font-size: 10px;
     font-weight: 800;
@@ -289,12 +289,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
     gap: 6px;
     padding: 7px 9px;
     border-radius: 999px;
-    background: #edf7f1;
-    color: #3e735e;
+    background: #fff5c7;
+    color: #7a6110;
     font-size: 8px;
     font-weight: 700;
 }
-.status-pill i { width: 5px; height: 5px; border-radius: 50%; background: #55a77d; }
+.status-pill i { width: 5px; height: 5px; border-radius: 50%; background: #d0a800; }
 
 .dashboard-layout { height: calc(100% - 72px); display: grid; grid-template-columns: 62px 1fr; }
 .dashboard-sidebar {
@@ -308,7 +308,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .mini-brand { width: 24px; height: 24px; margin-bottom: 8px; border-radius: 8px; background: var(--green-700); }
 .side-item { width: 24px; height: 24px; border-radius: 7px; background: #edf1ed; }
-.side-item.active { background: #dbece3; }
+.side-item.active { background: #eadcf8; }
 
 .dashboard-content { padding: 20px; }
 .metric-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -324,8 +324,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
     background: #fff;
 }
 .metric-icon { grid-row: 1 / 3; width: 26px; height: 26px; align-self: center; border-radius: 8px; }
-.metric-icon.green { background: #dcefe5; }
-.metric-icon.yellow { background: #eff1c8; }
+.metric-icon.green { background: #e8daf8; }
+.metric-icon.yellow { background: #fff0a6; }
 .metric-row small { color: #9aa49f; font-size: 8px; }
 .metric-row strong { font-size: 16px; }
 
@@ -370,9 +370,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .floating-card-bottom { bottom: 38px; left: -18px; }
 .floating-card small { display: block; color: #98a39d; font-size: 8px; }
 .floating-card strong { display: block; margin-top: 3px; font-size: 10px; }
-.floating-icon { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 8px; background: #dff1e6; color: #397860; font-size: 12px; }
+.floating-icon { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 8px; background: #fff0a6; color: #6d5420; font-size: 12px; }
 .mini-chart { height: 34px; display: flex; align-items: end; gap: 3px; }
-.mini-chart i { width: 4px; border-radius: 3px; background: #70a98e; }
+.mini-chart i { width: 4px; border-radius: 3px; background: #8c61bd; }
 .mini-chart i:nth-child(1) { height: 12px; }.mini-chart i:nth-child(2) { height: 19px; }.mini-chart i:nth-child(3) { height: 16px; }.mini-chart i:nth-child(4) { height: 26px; }.mini-chart i:nth-child(5) { height: 32px; background: var(--lime); }
 
 .quick-strip {
@@ -611,14 +611,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
     border-radius: 15px;
     transition: .2s ease;
 }
-.sop-grid a:hover { border-color: #b9cbbf; background: var(--cream); transform: translateX(4px); }
+.sop-grid a:hover { border-color: #d8cae8; background: var(--cream); transform: translateX(4px); }
 .sop-grid a > span {
     width: 44px;
     height: 44px;
     display: grid;
     place-items: center;
     border-radius: 12px;
-    background: #edf5ef;
+    background: #f2ebfa;
     color: var(--green-700);
     font-size: 11px;
     font-weight: 800;
@@ -627,7 +627,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .sop-grid p { margin: 0; color: var(--muted); font-size: 12px; }
 .sop-grid b { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--green-700); }
 
-footer { background: var(--green-950); color: #fff; }
+footer {
+    background: linear-gradient(135deg, #180d36 0%, #29145f 100%);
+    color: #fff;
+}
 .footer-top {
     width: min(1180px, calc(100% - 48px));
     min-height: 300px;
