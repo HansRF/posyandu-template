@@ -22,6 +22,7 @@
     <!--begin::Global Stylesheets Bundle(used by all pages)-->
     <link href="assets/plugins/global/plugins.bundle.css" rel="stylesheet" type="text/css"/>
     <link href="assets/css/style.bundle.css" rel="stylesheet" type="text/css"/>
+    <link href="styles.css" rel="stylesheet" type="text/css"/>
     <!--end::Global Stylesheets Bundle-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -118,14 +119,18 @@
                 <!--begin::Landing hero-->
                 <div class="d-flex flex-column flex-center w-100 min-h-350px min-h-lg-500px px-9">
                     <!--begin::Heading-->
-                    <div class="text-center mb-5 mb-lg-10 py-10 py-lg-20">
+                    <div class="text-center mb-5 mb-lg-10 py-10 py-lg-20 hero-content">
                         <!--begin::Title-->
-                        <h1 class="text-white lh-base fw-bolder fs-2x fs-lg-3x mb-15">Sistem Informasi Posyandu
+                        <div class="hero-eyebrow">Layanan Digital Kabupaten Bekasi</div>
+                        <h1 class="text-white lh-base fw-bolder fs-2x fs-lg-3x mb-6">Sistem Informasi <span class="hero-highlight">Posyandu</span>
                             <br/>
-                            <span style="background: linear-gradient(to right, #12CE5D 0%, #FFD80C 100%);-webkit-background-clip: text;-webkit-text-fill-color: transparent;">
-                                <span id="kt_landing_hero_text">Pemerintah Kabupaten Bekasi</span>
-                            </span>
+                            <span class="hero-subtitle" id="kt_landing_hero_text">Pemerintah Kabupaten Bekasi</span>
                         </h1>
+                        <p class="hero-description mx-auto mb-8">Satu platform terpadu untuk mendukung pencatatan, pemantauan, dan pelayanan posyandu di Kabupaten Bekasi.</p>
+                        <div class="hero-actions d-flex justify-content-center gap-3">
+                            <a href="#" class="btn btn-modern-primary">Masuk ke SIP</a>
+                            <a href="#dokumentasi" class="btn btn-modern-outline">Lihat Dokumentasi</a>
+                        </div>
                         <!--end::Title-->
                     </div>
                     <!--end::Heading-->
