@@ -350,8 +350,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
     margin-top: 12px;
     border-bottom: 1px solid #edf1ed;
 }
-.chart-bars i { flex: 1; border-radius: 5px 5px 0 0; background: #78b895; }
-.chart-bars i:nth-child(3n) { background: #cfe0a3; }
+.chart-bars i { flex: 1; border-radius: 5px 5px 0 0; background: #8c61bd; }
+.chart-bars i:nth-child(3n) { background: #ffd84d; }
 
 .floating-card {
     position: absolute;
@@ -461,7 +461,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
     transition: .25s ease;
 }
 .guide-card:hover { transform: translateY(-6px); border-color: #cddbd3; box-shadow: 0 20px 50px rgba(31,64,49,.09); }
-.guide-card.featured { background: var(--green-900); border-color: var(--green-900); color: #fff; }
+.guide-card.featured {
+    background: linear-gradient(135deg, #24145c 0%, #6336b3 100%);
+    border-color: #6336b3;
+    color: #fff;
+}
 .guide-icon {
     position: absolute;
     top: 24px;
@@ -511,7 +515,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .showcase-copy h2 { font-size: clamp(38px, 4vw, 54px); }
 .showcase-copy > p { max-width: 430px; margin: 20px 0 26px; color: var(--muted); line-height: 1.75; }
 .showcase-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-.showcase-tags span { padding: 8px 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--green-700); font-size: 11px; font-weight: 700; }
+.showcase-tags span { padding: 8px 11px; border: 1px solid #eadff5; border-radius: 999px; background: #fff; color: var(--green-700); font-size: 11px; font-weight: 700; }
 .showcase-window {
     position: relative;
     border: 1px solid #dfe6e0;
@@ -558,7 +562,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
     grid-template-columns: 38% 62%;
     align-items: end;
     padding: 100px max(24px, calc((100% - 1180px) / 2));
-    background: var(--green-900);
+    background: linear-gradient(135deg, #24145c 0%, #402182 58%, #6336b3 100%);
     color: #fff;
 }
 .stats-heading p { max-width: 390px; color: rgba(255,255,255,.58); line-height: 1.7; }
